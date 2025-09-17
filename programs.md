@@ -11,9 +11,7 @@ void main()
     int array[100], n, i, j, swap;
     printf("Enter number of elements:");
     scanf("%d", &n);
-    printf("
-Enter %d Numbers:
-", n);
+    printf("Enter %d Numbers:", n);
     for(i = 0; i < n; i++)
     {
         scanf("%d", &array[i]);
@@ -30,12 +28,10 @@ Enter %d Numbers:
             }
         }
     }
-    printf("Sorted Array:
-");
+    printf("Sorted Array:");
     for(i = 0; i < n; i++)
     {
-        printf("%d
-", array[i]);
+        printf("%d", array[i]);
     }
 }
 ```
@@ -63,24 +59,20 @@ void printArray(int arr[], int n)
     int i;
     for (i = 0; i < n; i++)
         printf("%d ", arr[i]);
-    printf("
-");
+    printf("\n");
 }
 void main()
 {
     int arr[100], n, i;
     printf("Enter number of elements:");
     scanf("%d", &n);
-    printf("
-Enter %d Numbers:
-", n);
+    printf("Enter %d Numbers:", n);
     for(i = 0; i < n; i++)
     {
         scanf("%d", &arr[i]);
     }
     insertionSort(arr, n);
-    printf("Sorted Array:
-");
+    printf("Sorted Array:");
     printArray(arr, n);
 }
 ```
@@ -95,9 +87,7 @@ void main()
     int x, arr[100], i, n, pos, count, val, j, minx, minj;
     printf("Enter the number of elements to be sorted: ");
     scanf("%d",&n);
-    printf("
-Enter %d Numbers:
-", n);
+    printf("Enter %d Numbers:", n);
     for (i = 0; i < n; i++)
     {
         scanf("%d",&arr[i]);
@@ -117,8 +107,7 @@ Enter %d Numbers:
         arr[minj] = arr[i];
         arr[i] = minx;
     }
-    printf("Sorted Array:
-");
+    printf("Sorted Array:");
     for(i = 0; i < n; i++)
     {
         printf("%d ",arr[i]);
@@ -136,8 +125,7 @@ void main()
     int arr[100], n, i, j, c, heap_root, temp;
     printf("Enter the number of elements to be sorted: ");
     scanf("%d",&n);
-    printf("Enter %d Numbers:
-", n);
+    printf("Enter %d Numbers:", n);
     for (i=0; i<n; i++)
     {
         scanf("%d",&arr[i]);
